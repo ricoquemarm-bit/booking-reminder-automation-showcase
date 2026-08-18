@@ -1,5 +1,7 @@
 # Booking & Reminder Automation — Portfolio Showcase
 
+![Exact workflow shown on Rico Integration](docs/portfolio-preview.png)
+
 ![n8n](https://img.shields.io/badge/n8n-Orchestration-FF6D5A?logo=n8n&logoColor=white) ![Booking](https://img.shields.io/badge/Automation-Booking_Operations-12366D) ![Timezone](https://img.shields.io/badge/Timezone-America%2FNew__York-2E8B57)
 
 A portfolio-safe case study for connecting appointment booking with confirmations, timed reminders, status updates, internal visibility, and no-show recovery.
